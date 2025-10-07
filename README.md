@@ -6,20 +6,20 @@ This project is an **Boozin** built using **Flutter**.
 
 ---
 
-For Demo download [APK](release\build\app-release.apk)
+For Demo download [APK](release/build/app-release.apk)
 
 
 ## Screen Recording
 
-![](release\recording\Screen_recording.mp4)
+![](release/recording/Screen_recording.mp4)
 
 ## Screenshots
 
-![](release\screenshot\img.png)
+![](release/screenshot/img.png)
 
-![](release\screenshot\img_1.png)
+![](release/screenshot/img_1.png)
 
-![](release\screenshot\img_2.png)
+![](release/screenshot/img_2.png)
 
 
 
